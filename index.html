@@ -37,22 +37,22 @@
   </section>
 
   <section class="section">
-    <h2>2. Số liệu tuần 19–25/11</h2><p class="lead">Số người bên dưới là người duy nhất theo định nghĩa event trong Supabase. Funnel cho biết bao nhiêu người tiến tiếp qua từng bước, không tự nói được lý do họ dừng.</p>
+    <h2>2. Số liệu tuần 19–25/11</h2><p class="lead">Số Supabase bên dưới đếm người duy nhất có event được ghi nhận. Vì bước đầu chưa lọc riêng event vào trang/mở app, đây chưa phải funnel đầy đủ từ lúc người dùng đến Keeuc.</p>
     <div class="grid">
-      <div class="card"><div class="sub">Người vào Keeuc</div><div class="kpi number">33.896</div><div class="sub">người duy nhất trong tuần</div></div>
-      <div class="card"><div class="sub">Đã tạo ít nhất một card</div><div class="kpi number">29.394</div><div class="sub">86,7% người vào; 77.573 card tổng</div></div>
+      <div class="card"><div class="sub">Người có event được ghi nhận</div><div class="kpi number">33.896</div><div class="sub">người duy nhất có ít nhất một event trong Supabase</div></div>
+      <div class="card"><div class="sub">Người có event tạo card</div><div class="kpi number">29.394</div><div class="sub">77.573 card được ghi nhận; chưa phải tỷ lệ chuyển đổi từ lượt vào</div></div>
       <div class="card"><div class="sub">Đăng ký mới</div><div class="kpi number">8.081</div><div class="sub">Supabase, trong khoảng 7 ngày</div></div>
     </div>
-    <div class="card" style="margin-top:14px"><h3>So với tuần trước: lượng hoạt động giảm, nhưng tỷ lệ tạo card gần như giữ nguyên</h3><table><thead><tr><th>Chỉ số</th><th>12–18/11</th><th>19–25/11</th><th>Thay đổi</th><th>Ý nghĩa</th></tr></thead><tbody>
-      <tr><td>Người vào Keeuc</td><td>48.728</td><td>33.896</td><td>−30,5%</td><td>Ít người vào hơn trong tuần.</td></tr>
-      <tr><td>Người tạo card</td><td>43.259</td><td>29.394</td><td>−32,0%</td><td>Giảm gần tương ứng với lượt vào.</td></tr>
-      <tr><td>Tỷ lệ tạo card</td><td>88,8%</td><td>86,7%</td><td>−2,1 điểm %</td><td>Khả năng bắt đầu/tạo ảnh tương đối ổn định; cần điều tra nguồn giảm lượt vào.</td></tr>
+    <div class="card" style="margin-top:14px"><h3>So với tuần trước: số người có hoạt động giảm; bước vào → tạo ảnh cần đo lại</h3><table><thead><tr><th>Chỉ số</th><th>12–18/11</th><th>19–25/11</th><th>Thay đổi</th><th>Ý nghĩa</th></tr></thead><tbody>
+      <tr><td>Người có event được ghi nhận</td><td>48.728</td><td>33.896</td><td>−30,5%</td><td>Số người có hoạt động trong Supabase giảm.</td></tr>
+      <tr><td>Người có event tạo card</td><td>43.259</td><td>29.394</td><td>−32,0%</td><td>Số người có event tạo ảnh cũng giảm.</td></tr>
+      <tr><td>Tỷ lệ tạo card trên người có event</td><td>88,8%</td><td>86,7%</td><td>−2,1 điểm %</td><td>Chỉ là tỷ lệ giữa hai nhóm event hiện có; chưa chứng minh người vào trang rồi tạo ảnh.</td></tr>
       <tr><td>Card đã tạo</td><td>110.282</td><td>77.573</td><td>−29,7%</td><td>Sản lượng card giảm cùng lượng người hoạt động.</td></tr>
     </tbody></table><p class="small">Hai khoảng đều đủ 7 ngày và cùng một truy vấn Supabase. Giảm hoạt động không đồng nghĩa với churn; cần cohort và dữ liệu cài/gỡ app để kết luận người dùng đã rời bỏ.</p></div>
-    <div class="flow" role="img" aria-label="Funnel tuần: 33.896 người vào, 29.394 tạo card, 23.639 được yêu cầu đăng nhập, 22.889 đăng nhập thành công, 4.309 có event chia sẻ/lưu/float">
-      <div class="step"><span class="n">1 · Vào Keeuc</span><b>33.896</b><small>điểm bắt đầu</small></div><div class="step"><span class="n">2 · Tạo card</span><b>29.394</b><small>86,7% người vào</small></div><div class="step"><span class="n">3 · Đến bước đăng nhập</span><b>23.639</b><small>80,4% người tạo card</small></div><div class="step"><span class="n">4 · Đăng nhập xong</span><b>22.889</b><small>96,8% được yêu cầu đăng nhập</small></div><div class="step"><span class="n">5 · Lưu/chia sẻ/float được ghi nhận</span><b>4.309</b><small>18,8% người đăng nhập xong</small></div>
+    <div class="flow" role="img" aria-label="Các nhóm event tuần: 33.896 người có ít nhất một event, 29.394 người có event tạo card, 23.639 đến bước yêu cầu đăng nhập, 22.889 đăng nhập thành công, 4.309 có event chia sẻ/lưu/float sau đăng nhập">
+      <div class="step"><span class="n">1 · Có event bất kỳ</span><b>33.896</b><small>không đồng nghĩa với lượt vào trang</small></div><div class="step"><span class="n">2 · Có event tạo card</span><b>29.394</b><small>chưa phải tỷ lệ từ lượt vào</small></div><div class="step"><span class="n">3 · Đến bước đăng nhập</span><b>23.639</b><small>80,4% nhóm có event tạo card</small></div><div class="step"><span class="n">4 · Đăng nhập xong</span><b>22.889</b><small>96,8% nhóm được yêu cầu đăng nhập</small></div><div class="step"><span class="n">5 · Có event lưu/chia sẻ/float</span><b>4.309</b><small>18,8% nhóm đăng nhập xong</small></div>
     </div>
-    <div class="note"><b>Cách hiểu đúng:</b> bước 5 gộp các event lưu, chia sẻ và float; hiện chưa tách rõ lưu riêng với đăng lên mạng xã hội. Vì vậy chưa thể kết luận 81,2% còn lại bỏ cuộc — họ có thể đã lưu ảnh theo cách chưa được ghi nhận hoặc chỉ tạo ảnh để xem.</div>
+    <div class="note"><b>Cách hiểu đúng:</b> hai bước đầu không phải funnel “vào trang → tạo ảnh”; bước đầu đang đếm người có bất kỳ event nào. Cần tính lại từ event vào trang/mở app. Bước cuối gộp lưu, chia sẻ và float, nên chưa thể kết luận 81,2% còn lại bỏ cuộc.</div>
   </section>
 
   <section class="section">
@@ -66,8 +66,8 @@
       <p class="small">Cùng một thang đo; mỗi cặp thanh là tuần trước rồi tuần mới. Thay đổi thiết bị-ngày: Web −31,6%; iPhone −14,4%; Android −39,6%.</p>
     </div>
     <div class="grid" style="margin-top:14px">
-      <div class="card"><h3>Hành vi tạo ảnh vẫn mạnh</h3><p>86,7% người vào đã tạo card; trung bình <b>2,64 card/người tạo</b>. Đây là tín hiệu người dùng có thể làm được sản phẩm chính.</p></div>
-      <div class="card"><h3>Hoạt động giảm trên cả ba nền tảng</h3><p>Thiết bị-ngày giảm nhiều nhất ở Android. Có thể là đợt tăng sau phát hành đã hạ nhiệt, nhưng cần xác minh số cài/mở lần đầu trước khi gọi là mất người dùng.</p></div>
+      <div class="card"><h3>Nhiều người có event tạo ảnh</h3><p>Supabase ghi <b>29.394 người</b> có event tạo card trong tuần, với 77.573 card. Chưa dùng 86,7% làm tỷ lệ “vào rồi tạo” cho đến khi xác nhận event vào trang/mở app.</p></div>
+      <div class="card"><h3>Số người có hoạt động giảm</h3><p>Supabase ghi nhận ít người có event hơn so với tuần trước; thiết bị-ngày giảm nhiều nhất ở Android. Cần kiểm tra số cài/mở lần đầu trước khi gọi đây là mất người dùng.</p></div>
       <div class="card"><h3>Hai mục đích sử dụng khác nhau</h3><p>Phản hồi mới vừa nhắc nội dung để chia sẻ, vừa nhắc lưu ảnh/nhật ký riêng. Keeuc cần đo cả “lưu cho mình” và “chia sẻ cho người khác”, không tối ưu riêng lượt đăng mạng xã hội.</p></div>
     </div>
   </section>
@@ -109,9 +109,9 @@
   <section class="section">
     <h2>7. Lịch sử để đối chiếu (không dùng làm backlog hiện tại)</h2><p class="lead">Giữ số tuần cũ để thấy bối cảnh. Các phản hồi/đề nghị đã giải quyết trước đây không được đề xuất lại nếu tuần mới không chứng minh còn tái diễn.</p>
     <div class="timeline">
-      <div class="card"><span class="tag info">10–17/11 · khoảng cũ</span><h3>Đợt hoạt động cao quanh 11–15/11</h3><p>Supabase ghi 51.239 người vào và 44.923 người tạo card cho khoảng 8 ngày tính cả hai đầu mốc. Không so trực tiếp tỷ lệ tổng với tuần 7 ngày.</p><p class="small">Tổng phản hồi 2.242 bản ghi; 892 có chữ.</p></div>
-      <div class="card"><span class="tag info">12–18/11 · tuần đủ 7 ngày</span><h3>Giai đoạn ngay trước tuần báo cáo</h3><p>48.728 người vào; 43.259 tạo card; 14.668 đăng ký mới. So với tuần này, lượt vào giảm 30,5%, người tạo card giảm 32,0%.</p><p class="small">Tổng phản hồi 2.027 bản ghi; 792 có chữ. Cùng độ dài tuần, cùng truy vấn Supabase.</p></div>
-      <div class="card"><span class="tag info">19–25/11 · tuần mới nhất</span><h3>Dữ liệu hiện tại để ra quyết định</h3><p>33.896 người vào; 29.394 tạo card; 8.081 đăng ký mới; 510 phản hồi có chữ.</p><p class="small">Chỉ tín hiệu mới tuần này dùng để chọn việc thử tiếp.</p></div>
+      <div class="card"><span class="tag info">10–17/11 · khoảng cũ</span><h3>Đợt hoạt động cao quanh 11–15/11</h3><p>Supabase ghi 51.239 người có event và 44.923 người có event tạo card trong khoảng 8 ngày tính cả hai đầu mốc. Không so trực tiếp khoảng này với tuần 7 ngày.</p><p class="small">Tổng phản hồi 2.242 bản ghi; 892 có chữ.</p></div>
+      <div class="card"><span class="tag info">12–18/11 · tuần đủ 7 ngày</span><h3>Giai đoạn ngay trước tuần báo cáo</h3><p>48.728 người có event; 43.259 có event tạo card; 14.668 đăng ký mới. So với tuần này, số người có event giảm 30,5%, số người có event tạo card giảm 32,0%.</p><p class="small">Tổng phản hồi 2.027 bản ghi; 792 có chữ. Cùng độ dài tuần, cùng truy vấn Supabase.</p></div>
+      <div class="card"><span class="tag info">19–25/11 · tuần mới nhất</span><h3>Dữ liệu hiện tại để ra quyết định</h3><p>33.896 người có event; 29.394 có event tạo card; 8.081 đăng ký mới; 510 phản hồi có chữ.</p><p class="small">Chỉ tín hiệu mới tuần này dùng để chọn việc thử tiếp.</p></div>
     </div>
   </section>
 
@@ -130,7 +130,7 @@
     <ul>
       <li>Tuần báo cáo là <b>19–25/11/2026</b>, đủ 7 ngày; ngày 26/11 chưa hoàn tất nên không đưa vào số tuần.</li>
       <li>Khoảng <b>10–17/11</b> gồm 8 ngày lịch nếu tính cả hai đầu; giữ làm mốc lịch sử theo yêu cầu nhưng không so với tuần 7 ngày như cùng độ dài.</li>
-      <li>Supabase funnel hiện là tổng Web+iOS+Android; số thiết bị-ngày từ Monitoring tách nền tảng nhưng không phải người dùng duy nhất.</li>
+      <li>Supabase hiện dùng người có bất kỳ event nào làm mẫu số; chưa xác nhận đây là người vào trang. Cần tính funnel lại từ event visit/first_open trước khi dùng tỷ lệ vào → tạo card. Supabase hiện gộp Web+iOS+Android; số thiết bị-ngày từ Monitoring tách nền tảng nhưng không phải người dùng duy nhất.</li>
       <li>Nhóm feedback là gắn nhãn tự động theo từ khóa; có thể trùng, cần xác nhận bằng đọc mẫu. Không công khai nội dung raw, email hay mã người dùng.</li>
       <li>Nhật ký xác nhận Android được gửi xét duyệt 10/11 và rollout Production 100% sau khi được duyệt; nhưng không ghi ngày duyệt/live. Play Console yêu cầu đăng nhập/hoàn tất xác minh trong lần truy cập này.</li>
       <li>Chưa có số Android uninstall, thời lượng phiên, MAU theo cohort hoặc retention D7 riêng nền tảng trong dữ liệu đã đọc.</li>
